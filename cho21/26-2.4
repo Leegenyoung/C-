@@ -1,0 +1,22 @@
+// **********************************************
+// 제 목 : 조건부 컴파일을 활용해 디버그 모드 설정하기
+// 날 짜 : 2026년 12월 2일
+// 작성자 : 2600130 이건영
+// **********************************************
+
+#define _CRT_SECURE_NO_WARNINGS
+#pragma warning(disable:6031)
+#include <stdio.h>
+
+#define DEBUG
+
+int main() {
+
+#ifdef DEBUG
+    printf("Debug mode is ON\n");
+#endif
+
+    printf("Program is running\n");
+
+    return 0;
+}
