@@ -1,0 +1,21 @@
+// **********************************************
+// 제 목 : 매크로 함수를 활용해 최댓값의 제곱 계산하기
+// 날 짜 : 2026년 12월 2일
+// 작성자 : 2600130 이건영
+// **********************************************
+
+#define _CRT_SECURE_NO_WARNINGS
+#pragma warning(disable:6031)
+#include <stdio.h>
+
+#define SQUARE(X) ((X) * (X))
+#define MAX(X, Y) ((X) > (Y) ? (X) : (Y))
+
+int main() {
+    int a = 3, b = 5;
+
+    printf("Maximum: %d\n", MAX(a, b));
+    printf("Square of maximum: %d\n", SQUARE(MAX(a, b)));
+
+    return 0;
+}
